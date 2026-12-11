@@ -1,28 +1,54 @@
-Megamp – Battery Warranty Claims Dashboard
-Project Notes
-==============================================
+# Megamp – Battery Warranty Claims Dashboard
+## Project Documentation & Technical Overview
 
-1. Additional Features With More Development Time
--------------------------------------------------
-- Backend integration with a REST API and PostgreSQL database so multiple staff members can share live claim data.
-- Role-based login (Admin, Staff, Viewer) to control who can approve or reject claims.
-- A claim detail modal or drawer to record inspection notes, customer contact details, and failure reasons.
-- Sorting by claim date or status, and CSV export for monthly warranty reporting.
-- A "Reset Sample Data" option or ability to add new warranty claims directly from a form.
+### 1. Potential Enhancements and Future Scope
 
-2. Current Project Limitations
-------------------------------
-- Data is stored only in browser LocalStorage; clearing browser data or opening the page on another device resets the claims to the 15 default sample records.
-- No user authentication or role-based access control is implemented (anyone opening index.html can update claims).
-- All 15 warranty claims are fictional sample records created for demonstration purposes.
-- No server-side validation, audit history log, or pagination (suitable for small datasets).
+The current implementation provides the core warranty claim management workflow. With additional development time, the following enhancements could improve its scalability, security, and usability.
 
-3. Technologies Used
---------------------
-- HTML5 (semantic page structure)
-- CSS3 (clean, responsive business layout using Flexbox and CSS Grid)
-- Vanilla JavaScript (DOM manipulation, search/filter logic, workflow validation, LocalStorage persistence)
+- **Backend and Database Integration:** Integrate a RESTful API with PostgreSQL to enable centralized data storage, real-time claim updates, and access across multiple devices and staff members.
+- **Role-Based Access Control (RBAC):** Implement secure authentication with Admin, Staff, and Viewer roles, ensuring that only authorized personnel can approve or reject warranty claims.
+- **Detailed Claim Management:** Introduce a dedicated claim details modal or drawer to capture inspection notes, customer contact information, battery failure reasons, and supporting documentation.
+- **Advanced Search and Reporting:** Add sorting by claim date, status, and other relevant fields, along with CSV export functionality for monthly warranty reports.
+- **Claim Creation and Data Management:** Provide a form to register new warranty claims and an option to reset the application to its original demonstration dataset.
+- **Audit Logging:** Maintain a history of claim status changes, including the action performed, timestamp, and responsible staff member.
 
-4. AI Tools Used During Development
------------------------------------
-- Used an AI coding assistant (Antigravity / Gemini) to help structure the HTML/CSS/JavaScript files, format the one-page backend architecture proposal, and review edge cases in the claim status workflow.
+### 2. Current Implementation and Limitations
+
+The dashboard currently demonstrates the essential warranty claim management workflow, including claim inspection, approval, rejection, search, filtering, and status management.
+
+The following limitations apply to the current prototype:
+
+- **Local Data Persistence:** All claim records are stored in browser LocalStorage. Clearing browser data or accessing the application from another device will restore the 15 default sample records.
+- **No Authentication:** The application does not currently implement user authentication or role-based permissions. Anyone with access to the application can interact with the available dashboard functionality.
+- **Demonstration Dataset:** The application contains 15 fictional warranty claim records created exclusively for demonstration and testing purposes.
+- **Client-Side Processing:** All validation, filtering, and claim status updates are handled in the browser without server-side processing.
+- **No Audit Trail:** Previous claim modifications and approval/rejection activities are not recorded in a centralized history.
+- **Limited Scalability:** Pagination and server-side data processing are not implemented, making the current version more suitable for small demonstration datasets.
+
+### 3. Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Semantic page structure and dashboard components |
+| CSS3 | Responsive styling, Flexbox, and CSS Grid layouts |
+| Vanilla JavaScript | DOM manipulation, search, filtering, and workflow management |
+| Browser LocalStorage | Persistent storage of warranty claim records |
+
+### 4. AI-Assisted Development
+
+An AI coding assistant (Antigravity / Gemini) was used as a development support tool to improve implementation efficiency and code quality.
+
+Its contributions included:
+
+- Assisting with the initial structure and organization of HTML, CSS, and JavaScript files.
+- Supporting the preparation and formatting of the backend architecture proposal.
+- Reviewing claim status transitions and identifying potential workflow edge cases.
+- Helping refine the dashboard structure and improve implementation clarity.
+
+The application logic, feature integration, and final implementation were reviewed as part of the development process.
+
+### 5. Conclusion
+
+The Megamp Battery Warranty Claims Dashboard demonstrates a functional frontend prototype for managing battery warranty claims through a structured inspection, approval, and rejection workflow.
+
+The current version establishes the foundation for a more comprehensive warranty management platform. Future integration with a backend API, PostgreSQL, authentication, role-based permissions, and audit logging would enable the application to evolve into a centralized, secure, and scalable business solution.
