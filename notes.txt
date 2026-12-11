@@ -1,0 +1,28 @@
+Megamp – Battery Warranty Claims Dashboard
+Project Notes
+==============================================
+
+1. Additional Features With More Development Time
+-------------------------------------------------
+- Backend integration with a REST API and PostgreSQL database so multiple staff members can share live claim data.
+- Role-based login (Admin, Staff, Viewer) to control who can approve or reject claims.
+- A claim detail modal or drawer to record inspection notes, customer contact details, and failure reasons.
+- Sorting by claim date or status, and CSV export for monthly warranty reporting.
+- A "Reset Sample Data" option or ability to add new warranty claims directly from a form.
+
+2. Current Project Limitations
+------------------------------
+- Data is stored only in browser LocalStorage; clearing browser data or opening the page on another device resets the claims to the 15 default sample records.
+- No user authentication or role-based access control is implemented (anyone opening index.html can update claims).
+- All 15 warranty claims are fictional sample records created for demonstration purposes.
+- No server-side validation, audit history log, or pagination (suitable for small datasets).
+
+3. Technologies Used
+--------------------
+- HTML5 (semantic page structure)
+- CSS3 (clean, responsive business layout using Flexbox and CSS Grid)
+- Vanilla JavaScript (DOM manipulation, search/filter logic, workflow validation, LocalStorage persistence)
+
+4. AI Tools Used During Development
+-----------------------------------
+- Used an AI coding assistant (Antigravity / Gemini) to help structure the HTML/CSS/JavaScript files, format the one-page backend architecture proposal, and review edge cases in the claim status workflow.

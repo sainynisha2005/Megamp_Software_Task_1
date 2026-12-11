@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Megamp – Battery Warranty Claims</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark">M</span>
+          <span>MEGAMP</span>
+        </div>
+        <span id="current-date" class="date"></span>
+      </header>
+
+      <main>
+        <section class="page-heading">
+          <div>
+            <p class="eyebrow">Warranty operations</p>
+            <h1>Battery warranty claims</h1>
+          </div>
+        </section>
+
+        <section class="summary" aria-label="Claim summary">
+          <article class="summary-card total">
+            <p>Total claims</p>
+            <strong id="count-total">0</strong>
+          </article>
+          <article class="summary-card">
+            <p>New</p>
+            <strong id="count-new">0</strong>
+          </article>
+          <article class="summary-card">
+            <p>Inspection</p>
+            <strong id="count-inspection">0</strong>
+          </article>
+          <article class="summary-card">
+            <p>Approved</p>
+            <strong id="count-approved">0</strong>
+          </article>
+          <article class="summary-card">
+            <p>Rejected</p>
+            <strong id="count-rejected">0</strong>
+          </article>
+        </section>
+
+        <section class="claims">
+          <div class="toolbar">
+            <label class="search">
+              <span class="visually-hidden">Search claims</span>
+              <input
+                id="search-input"
+                type="search"
+                placeholder="Search claim or serial number"
+                autocomplete="off"
+              />
+            </label>
+            <label class="filter">
+              <span>Status</span>
+              <select id="status-filter">
+                <option value="All">All statuses</option>
+                <option value="New">New</option>
+                <option value="Inspection">Inspection</option>
+                <option value="Approved">Approved</option>
+                <option value="Rejected">Rejected</option>
+              </select>
+            </label>
+          </div>
+
+          <div
+            id="status-message"
+            class="status-message"
+            role="status"
+            aria-live="polite"
+            hidden
+          ></div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Claim</th>
+                  <th>Serial number</th>
+                  <th>Battery model</th>
+                  <th>City</th>
+                  <th>Claim date</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="claims-table-body"></tbody>
+            </table>
+          </div>
+
+          <div id="empty-state" class="empty-state" hidden>
+            No matching claims found.
+          </div>
+        </section>
+      </main>
+
+      <footer>Megamp Battery Manufacturing</footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
